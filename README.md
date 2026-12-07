@@ -10,7 +10,6 @@ The repository is organized by topic to make implementations easy to navigate, r
 dsa-solutions/
 ├── Arrays/
 ├── Search/
-├── Stack/
 ├── String/
 └── README.md
 ```
@@ -22,7 +21,7 @@ dsa-solutions/
 | Arrays | Two Sum, Maximum Subarray, Move Zeroes, Duplicate Detection, Array Operations |
 | Searching | Binary Search |
 | Strings | String Reversal, Anagram, Palindrome, String Manipulation |
-| Stack | Parentheses Validation |
+
 
 ## Implementation Standards
 
