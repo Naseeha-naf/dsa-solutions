@@ -18,7 +18,7 @@ dsa-solutions/
 
 | Category | Concepts & Implementations |
 |---|---|
-| Arrays | Two Sum, Maximum Subarray, Move Zeroes, Duplicate Detection, Array Operations |
+| Arrays | Two Sum, Maximum Avg Subarray, Move Zeroes, Duplicate Detection, Array Operations |
 | Searching | Binary Search |
 | Strings | String Reversal, Anagram, Palindrome, String Manipulation |
 
