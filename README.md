@@ -1,28 +1,52 @@
-## 🧠 DSA Solutions – Java Practice Repo
+# Java Data Structures & Algorithms
 
-  🚀 About This Repository
-  This repository contains my Data Structures & Algorithms practice solutions written in Java.
-I use this space to improve my problem-solving skills, logic building, and coding consistency.
+A curated collection of Data Structures and Algorithms problems implemented in Java, documenting practical problem-solving approaches and core algorithmic concepts.
 
-💻 What I’m Practicing
-🧩 Arrays
-🔤 Strings
-🪟 Sliding Window
-🔑 Hashing
-📊 Basic Math Problems
+The repository is organized by topic to make implementations easy to navigate, review, and extend.
 
-📌 Goals of This Repo
-  Improve coding logic step by step
-  Build strong DSA foundation
-  Practice LeetCode problems daily
-  Prepare for interviews 🚀
-  🧠 Problem-Solving Approach
+## Repository Structure
 
-⚡ Language Used
- Java ☕
+```text
+dsa-solutions/
+├── Arrays/
+├── Search/
+├── Stack/
+├── String/
+└── README.md
+```
 
-📈 Progress Mindset
-“Consistency beats perfection. I focus on improving a little every day.”
+## Problem Categories
 
-🤝 Connect with Me
-Always open to learning, feedback, and collaboration 🚀
+| Category | Concepts & Implementations |
+|---|---|
+| Arrays | Two Sum, Maximum Subarray, Move Zeroes, Duplicate Detection, Array Operations |
+| Searching | Binary Search |
+| Strings | String Reversal, Anagram, Palindrome, String Manipulation |
+| Stack | Parentheses Validation |
+
+## Implementation Standards
+
+Each solution is developed with attention to:
+
+- **Correctness:** Handling expected inputs and relevant edge cases.
+- **Readability:** Keeping implementations understandable and maintainable.
+- **Efficiency:** Considering time and space complexity.
+- **Problem-solving:** Selecting suitable data structures and algorithmic approaches.
+
+## Technology
+
+| Component | Choice |
+|---|---|
+| Programming Language | Java |
+| Problem-Solving Platform | LeetCode |
+| Version Control | Git & GitHub |
+
+## Repository Evolution
+
+This repository is continuously updated as I solve new problems, revisit existing implementations, and strengthen my understanding of data structures and algorithms.
+
+The objective is to build a solid foundation in algorithmic thinking and efficient Java programming.
+
+---
+
+*Java · Data Structures · Algorithms · Problem Solving*
