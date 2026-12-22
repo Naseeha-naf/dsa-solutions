@@ -56,6 +56,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
+| [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
@@ -75,6 +76,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -83,4 +85,12 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
