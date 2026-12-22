@@ -1,19 +1,18 @@
 class Solution {
     public int pivotIndex(int[] nums) {
-        int n=nums.length;
-        for(int i=0;i<n;i++){
-            int sl=0;
-            int sr=0;
-            for(int j=0;j<i;j++){
-                sl+=nums[j];
+        int ls=0;
+        int total=0;
+        int rs=0;
+        for(int i=0;i<nums.length;i++) total+=nums[i];
+            
+        for(int i=0;i<nums.length;i++){
+            rs=total-ls-nums[i];
+            if(rs==ls){
+                return i;
             }
-            for(int k=i+1;k<n;k++){
-                sr+=nums[k];
-            }
-            if(sl==sr) return i;
-
+             else ls=ls+nums[i];
         }
-        return -1;
+        return -1; 
         
-        }
     }
+}
