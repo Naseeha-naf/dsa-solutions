@@ -57,6 +57,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | ------- |
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -98,4 +99,5 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
