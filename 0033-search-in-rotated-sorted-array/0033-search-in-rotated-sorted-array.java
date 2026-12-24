@@ -13,7 +13,7 @@ class Solution {
             // Left half is sorted
             if (nums[l] <= nums[mid]) {
                 if (target >= nums[l] && target < nums[mid]) {
-                    r = mid - 1;
+                    r = mid - 1; // eliminate right half
                 } else {
                     l = mid + 1;
                 }
