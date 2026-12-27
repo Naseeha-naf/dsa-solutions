@@ -55,6 +55,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -77,6 +78,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 ## String
