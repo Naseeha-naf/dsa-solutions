@@ -88,6 +88,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0008-string-to-integer-atoi](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0008-string-to-integer-atoi) |
 ## Sliding Window
 |  |
 | ------- |
