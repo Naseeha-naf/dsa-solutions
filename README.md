@@ -59,6 +59,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -73,6 +74,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
@@ -89,6 +91,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 ## Stack
 |  |
 | ------- |
@@ -102,4 +105,5 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
