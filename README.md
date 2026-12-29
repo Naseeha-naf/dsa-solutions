@@ -90,6 +90,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0008-string-to-integer-atoi) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -101,6 +102,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0739-daily-temperatures) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
