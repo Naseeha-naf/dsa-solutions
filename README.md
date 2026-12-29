@@ -61,6 +61,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -98,6 +99,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
@@ -110,4 +112,8 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
