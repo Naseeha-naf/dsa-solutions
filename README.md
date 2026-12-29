@@ -102,12 +102,14 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naseeha-naf/dsa-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
 ## Binary Search
 |  |
 | ------- |
@@ -118,4 +120,12 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
