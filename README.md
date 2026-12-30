@@ -61,6 +61,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
+| [0622-design-circular-queue](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0622-design-circular-queue) |
 | [0682-baseball-game](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0739-daily-temperatures) |
@@ -123,6 +124,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
@@ -133,5 +135,10 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 ## Queue
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0933-number-of-recent-calls) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
