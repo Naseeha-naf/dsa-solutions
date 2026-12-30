@@ -124,8 +124,14 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
