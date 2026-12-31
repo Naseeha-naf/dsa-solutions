@@ -115,6 +115,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 ## Simulation
@@ -141,4 +142,12 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0622-design-circular-queue) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
