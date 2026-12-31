@@ -58,6 +58,7 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 | [0001-two-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0088-merge-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0496-next-greater-element-i](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0496-next-greater-element-i) |
@@ -70,10 +71,12 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0088-merge-sorted-array) |
 ## Prefix Sum
 |  |
 | ------- |
