@@ -153,4 +153,8 @@ The objective is to build a solid foundation in algorithmic thinking and efficie
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0069-sqrtx) |
+## Database
+|  |
+| ------- |
+| [0577-employee-bonus](https://github.com/Naseeha-naf/dsa-solutions/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
